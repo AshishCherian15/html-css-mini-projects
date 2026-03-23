@@ -18,6 +18,8 @@ All projects demonstrate core HTML5, CSS3 concepts with clean code, best practic
 | **Key Concepts** | Intersection Observer, CSS transforms, Transitions |
 | **Certificate** | LUESRAFEB12633 |
 
+![Scroll Reveal Screenshot](01-scroll-reveal/SCROLL.jpeg)
+
 ```
 Demonstrates:
 ✨ Elements animate into view on scroll
@@ -37,6 +39,8 @@ Demonstrates:
 | **Tech Stack** | HTML5, CSS3 |
 | **Key Concepts** | Flexbox, Box-shadow, Hover effects, Visual hierarchy |
 | **Certificate** | LUEPCFEB12635 |
+
+![Product Card Screenshot](02-product-card/PRODUCT%20CARD.jpeg)
 
 ```
 Demonstrates:
@@ -59,6 +63,8 @@ Demonstrates:
 | **Key Concepts** | Flexbox layout, Responsive design, Navigation |
 | **Certificate** | LUEHTMLFEB126257 |
 
+![Landing Page Screenshot](03-landing-page/LANDING.jpeg)
+
 ```
 Demonstrates:
 📱 Responsive header and navigation
@@ -79,6 +85,8 @@ Demonstrates:
 | **Tech Stack** | HTML5, CSS3 |
 | **Key Concepts** | Form elements, Input types, Accessibility, Focus states |
 | **Certificate** | LUESFFEB12678 |
+
+![Survey Form Screenshot](04-survey-form/SURVEY.jpeg)
 
 ```
 Demonstrates:
@@ -103,6 +111,8 @@ Demonstrates:
 | **Key Concepts** | Flexbox grid, Hover animations, nth-child selectors |
 | **Certificate** | LUETBFEB12662 |
 
+![Testimonial Block Screenshot](05-testimonial-block/TESTIMONIAL.jpeg)
+
 ```
 Demonstrates:
 💬 5 testimonial cards in responsive grid
@@ -124,6 +134,8 @@ Demonstrates:
 | **Tech Stack** | HTML5, CSS3 |
 | **Key Concepts** | Semantic HTML, Image handling, Badge styling |
 | **Certificate** | LUEHTMLFEB126257 |
+
+![Personal Profile Screenshot](06-personal-profile/PERSONAL%20PROFILE.jpeg)
 
 ```
 Demonstrates:
