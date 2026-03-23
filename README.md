@@ -13,7 +13,7 @@ All projects demonstrate core HTML5, CSS3 concepts with clean code, best practic
 
 | Feature | Details |
 |---------|---------|
-| **Live Demo** | [🔗 View Live](https://scroll-reveal.vercel.app) |
+| **Live Demo** | [🔗 View Live](https://html-css-mini-projects-nu.vercel.app/) |
 | **Tech Stack** | HTML5, CSS3, Vanilla JavaScript |
 | **Key Concepts** | Intersection Observer, CSS transforms, Transitions |
 | **Certificate** | LUESRAFEB12633 |
@@ -33,7 +33,7 @@ Demonstrates:
 
 | Feature | Details |
 |---------|---------|
-| **Live Demo** | [🔗 View Live](https://product-card.vercel.app) |
+| **Live Demo** | [🔗 View Live](https://02-product-card.vercel.app/) |
 | **Tech Stack** | HTML5, CSS3 |
 | **Key Concepts** | Flexbox, Box-shadow, Hover effects, Visual hierarchy |
 | **Certificate** | LUEPCFEB12635 |
@@ -54,7 +54,7 @@ Demonstrates:
 
 | Feature | Details |
 |---------|---------|
-| **Live Demo** | [🔗 View Live](https://landing-page.vercel.app) |
+| **Live Demo** | [🔗 View Live](https://03-landing-page-eta.vercel.app/) |
 | **Tech Stack** | HTML5, CSS3 |
 | **Key Concepts** | Flexbox layout, Responsive design, Navigation |
 | **Certificate** | LUEHTMLFEB126257 |
@@ -75,7 +75,7 @@ Demonstrates:
 
 | Feature | Details |
 |---------|---------|
-| **Live Demo** | [🔗 View Live](https://survey-form.vercel.app) |
+| **Live Demo** | [🔗 View Live](https://04-survey-form.vercel.app/) |
 | **Tech Stack** | HTML5, CSS3 |
 | **Key Concepts** | Form elements, Input types, Accessibility, Focus states |
 | **Certificate** | LUESFFEB12678 |
@@ -98,7 +98,7 @@ Demonstrates:
 
 | Feature | Details |
 |---------|---------|
-| **Live Demo** | [🔗 View Live](https://testimonial-block.vercel.app) |
+| **Live Demo** | [🔗 View Live](https://05-testimonial-block.vercel.app/) |
 | **Tech Stack** | HTML5, CSS3 |
 | **Key Concepts** | Flexbox grid, Hover animations, nth-child selectors |
 | **Certificate** | LUETBFEB12662 |
@@ -120,7 +120,7 @@ Demonstrates:
 
 | Feature | Details |
 |---------|---------|
-| **Live Demo** | [🔗 View Live](https://personal-profile.vercel.app) |
+| **Live Demo** | [🔗 View Live](https://06-personal-profile.vercel.app/) |
 | **Tech Stack** | HTML5, CSS3 |
 | **Key Concepts** | Semantic HTML, Image handling, Badge styling |
 | **Certificate** | LUEHTMLFEB126257 |
@@ -260,12 +260,12 @@ These projects are part of the LetsUpgrade Bootcamp curriculum and are created f
 
 | Project | Live Demo | Code |
 |---------|-----------|------|
-| 📜 Scroll Reveal | [Live](https://scroll-reveal.vercel.app) | [GitHub](https://github.com/AshishCherian15/html-css-mini-projects/tree/main/01-scroll-reveal) |
-| 🛍️ Product Card | [Live](https://product-card.vercel.app) | [GitHub](https://github.com/AshishCherian15/html-css-mini-projects/tree/main/02-product-card) |
-| 🏠 Landing Page | [Live](https://landing-page.vercel.app) | [GitHub](https://github.com/AshishCherian15/html-css-mini-projects/tree/main/03-landing-page) |
-| 📋 Survey Form | [Live](https://survey-form.vercel.app) | [GitHub](https://github.com/AshishCherian15/html-css-mini-projects/tree/main/04-survey-form) |
-| ⭐ Testimonial | [Live](https://testimonial-block.vercel.app) | [GitHub](https://github.com/AshishCherian15/html-css-mini-projects/tree/main/05-testimonial-block) |
-| 👤 Personal Profile | [Live](https://personal-profile.vercel.app) | [GitHub](https://github.com/AshishCherian15/html-css-mini-projects/tree/main/06-personal-profile) |
+| 📜 Scroll Reveal | [Live](https://html-css-mini-projects-nu.vercel.app/) | [GitHub](https://github.com/AshishCherian15/html-css-mini-projects/tree/main/01-scroll-reveal) |
+| 🛍️ Product Card | [Live](https://02-product-card.vercel.app/) | [GitHub](https://github.com/AshishCherian15/html-css-mini-projects/tree/main/02-product-card) |
+| 🏠 Landing Page | [Live](https://03-landing-page-eta.vercel.app/) | [GitHub](https://github.com/AshishCherian15/html-css-mini-projects/tree/main/03-landing-page) |
+| 📋 Survey Form | [Live](https://04-survey-form.vercel.app/) | [GitHub](https://github.com/AshishCherian15/html-css-mini-projects/tree/main/04-survey-form) |
+| ⭐ Testimonial | [Live](https://05-testimonial-block.vercel.app/) | [GitHub](https://github.com/AshishCherian15/html-css-mini-projects/tree/main/05-testimonial-block) |
+| 👤 Personal Profile | [Live](https://06-personal-profile.vercel.app/) | [GitHub](https://github.com/AshishCherian15/html-css-mini-projects/tree/main/06-personal-profile) |
 
 ---
 
