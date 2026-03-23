@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Testimonial Section</title>
+  <style>
+
+    /* basic reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      color: #333;
+      padding: 50px 16px;
+    }
+
+    /* section heading area */
+    .section-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-header h2 {
+      font-size: 1.9rem;
+      color: #1a73e8;
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      font-size: 0.95rem;
+      color: #777;
+    }
+
+    /* testimonials row using flexbox */
+    .testimonials-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      justify-content: center;
+      max-width: 1050px;
+      margin: 0 auto;
+    }
+
+    /* individual testimonial card */
+    .card {
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.09);
+      padding: 28px 24px;
+      flex: 1 1 280px;
+      max-width: 320px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-top: 4px solid #1a73e8;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.13);
+    }
+
+    /* big quote mark at top */
+    .quote-mark {
+      font-size: 3rem;
+      color: #1a73e8;
+      line-height: 1;
+      font-family: Georgia, serif;
+    }
+
+    /* testimonial text */
+    .card-text {
+      font-size: 0.93rem;
+      color: #555;
+      line-height: 1.7;
+      flex-grow: 1;
+    }
+
+    /* star rating */
+    .stars {
+      color: #f5a623;
+      font-size: 1rem;
+      letter-spacing: 2px;
+    }
+
+    /* bottom user info */
+    .card-footer {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      border-top: 1px solid #eee;
+      padding-top: 14px;
+    }
+
+    /* avatar circle with initials */
+    .avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background-color: #e8f0fe;
+      color: #1a73e8;
+      font-weight: bold;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .user-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    /* user name */
+    .user-name {
+      font-size: 0.95rem;
+      font-weight: bold;
+      color: #222;
+    }
+
+    /* user role */
+    .user-role {
+      font-size: 0.8rem;
+      color: #888;
+    }
+
+    /* slightly different accent colors for each card */
+    .card:nth-child(2) { border-top-color: #27ae60; }
+    .card:nth-child(2) .quote-mark { color: #27ae60; }
+    .card:nth-child(2) .avatar     { background-color: #eafaf1; color: #27ae60; }
+
+    .card:nth-child(3) { border-top-color: #e67e22; }
+    .card:nth-child(3) .quote-mark { color: #e67e22; }
+    .card:nth-child(3) .avatar     { background-color: #fff3e0; color: #e67e22; }
+
+    .card:nth-child(4) { border-top-color: #8e44ad; }
+    .card:nth-child(4) .quote-mark { color: #8e44ad; }
+    .card:nth-child(4) .avatar     { background-color: #f5eef8; color: #8e44ad; }
+
+    .card:nth-child(5) { border-top-color: #e53935; }
+    .card:nth-child(5) .quote-mark { color: #e53935; }
+    .card:nth-child(5) .avatar     { background-color: #fdecea; color: #e53935; }
+
+    /* responsive - stack on small screens */
+    @media (max-width: 600px) {
+      .card {
+        max-width: 100%;
+        flex: 1 1 100%;
+      }
+
+      .section-header h2 {
+        font-size: 1.5rem;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- SECTION HEADING -->
+  <div class="section-header">
+    <h2>💬 What Our Users Say</h2>
+    <p>Real feedback from real students and professionals who use our platform</p>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <div class="testimonials-container">
+
+    <!-- Card 1 -->
+    <div class="card">
+      <div class="quote-mark">"</div>
+      <p class="card-text">
+        This platform completely changed how I study. The resources are well-organized
+        and the content is easy to understand. I cleared my semester exams with
+        much better marks than before!
+      </p>
+      <div class="stars">★★★★★</div>
+      <div class="card-footer">
+        <div class="avatar">RK</div>
+        <div class="user-info">
+          <span class="user-name">Ravi Kumar</span>
+          <span class="user-role">B.Tech CSE Student</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <div class="quote-mark">"</div>
+      <p class="card-text">
+        As a frontend developer, I always look for clean and practical learning
+        material. This site gives exactly that — no fluff, just the stuff that
+        actually matters in real projects.
+      </p>
+      <div class="stars">★★★★★</div>
+      <div class="card-footer">
+        <div class="avatar">PS</div>
+        <div class="user-info">
+          <span class="user-name">Priya Sharma</span>
+          <span class="user-role">Frontend Developer</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <div class="quote-mark">"</div>
+      <p class="card-text">
+        I recommended this to my whole team. The tutorials are beginner-friendly
+        and the projects helped our interns get up to speed really quickly. 
+        Fantastic resource overall.
+      </p>
+      <div class="stars">★★★★☆</div>
+      <div class="card-footer">
+        <div class="avatar">AM</div>
+        <div class="user-info">
+          <span class="user-name">Arjun Menon</span>
+          <span class="user-role">Tech Lead, StartupXYZ</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+      <div class="quote-mark">"</div>
+      <p class="card-text">
+        I was struggling with DSA concepts for months. After going through the
+        structured roadmap here, things finally clicked. Got placed in a good
+        company last month. Grateful!
+      </p>
+      <div class="stars">★★★★★</div>
+      <div class="card-footer">
+        <div class="avatar">SN</div>
+        <div class="user-info">
+          <span class="user-name">Sneha Nair</span>
+          <span class="user-role">Software Engineer</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="card">
+      <div class="quote-mark">"</div>
+      <p class="card-text">
+        Even as a non-CS background student, I found the explanations very
+        clear. The step-by-step approach to web development made it easy for
+        me to build my first website within a week!
+      </p>
+      <div class="stars">★★★★★</div>
+      <div class="card-footer">
+        <div class="avatar">KR</div>
+        <div class="user-info">
+          <span class="user-name">Kiran Reddy</span>
+          <span class="user-role">MBA Student</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

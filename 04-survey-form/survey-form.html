@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>User Feedback Survey</title>
+  <style>
+
+    /* basic reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      color: #333;
+      padding: 40px 16px;
+    }
+
+    /* page heading */
+    .page-title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .page-title h1 {
+      font-size: 1.9rem;
+      color: #1a73e8;
+      margin-bottom: 6px;
+    }
+
+    .page-title p {
+      font-size: 0.95rem;
+      color: #666;
+    }
+
+    /* form card */
+    form {
+      background-color: #ffffff;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 36px 32px;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    }
+
+    /* each field group */
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: bold;
+      color: #444;
+      margin-bottom: 7px;
+    }
+
+    /* text, email, number inputs */
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    textarea {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      transition: border-color 0.2s ease;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="number"]:focus,
+    textarea:focus {
+      border-color: #1a73e8;
+      outline: none;
+      background-color: #fff;
+    }
+
+    textarea {
+      height: 110px;
+      resize: vertical;
+    }
+
+    /* radio and checkbox rows */
+    .options-group {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .options-group label {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-weight: normal;
+      font-size: 0.92rem;
+      cursor: pointer;
+      color: #555;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      accent-color: #1a73e8;
+      cursor: pointer;
+    }
+
+    /* divider between sections */
+    .divider {
+      border: none;
+      border-top: 1px solid #e8e8e8;
+      margin: 24px 0;
+    }
+
+    /* section mini heading */
+    .section-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #1a73e8;
+      font-weight: bold;
+      margin-bottom: 14px;
+    }
+
+    /* submit button */
+    .btn-submit {
+      display: block;
+      width: 100%;
+      padding: 13px;
+      background-color: #1a73e8;
+      color: white;
+      font-size: 1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn-submit:hover {
+      background-color: #1558b0;
+      transform: scale(1.02);
+    }
+
+    /* required star */
+    .required {
+      color: #e53935;
+      margin-left: 3px;
+    }
+
+    /* responsive */
+    @media (max-width: 500px) {
+      form {
+        padding: 24px 18px;
+      }
+
+      .page-title h1 {
+        font-size: 1.5rem;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- PAGE TITLE -->
+  <div class="page-title">
+    <h1>📋 User Feedback Survey</h1>
+    <p>We value your feedback! Please fill out the form below.</p>
+  </div>
+
+  <!-- SURVEY FORM -->
+  <form>
+
+    <!-- PERSONAL INFO -->
+    <p class="section-label">Personal Information</p>
+
+    <div class="form-group">
+      <label for="fullname">Full Name <span class="required">*</span></label>
+      <input type="text" id="fullname" name="fullname" placeholder="e.g. Ashish Cherian" />
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email Address <span class="required">*</span></label>
+      <input type="email" id="email" name="email" placeholder="e.g. ashishcherian15@gmail.com" />
+    </div>
+
+    <div class="form-group">
+      <label for="age">Age</label>
+      <input type="number" id="age" name="age" placeholder="e.g. 21" min="1" max="100" />
+    </div>
+
+    <hr class="divider" />
+
+    <!-- GENDER -->
+    <p class="section-label">Gender</p>
+    <div class="form-group">
+      <div class="options-group">
+        <label><input type="radio" name="gender" value="male" /> Male</label>
+        <label><input type="radio" name="gender" value="female" /> Female</label>
+        <label><input type="radio" name="gender" value="other" /> Prefer not to say</label>
+      </div>
+    </div>
+
+    <hr class="divider" />
+
+    <!-- TOPICS OF INTEREST -->
+    <p class="section-label">Topics of Interest</p>
+    <div class="form-group">
+      <div class="options-group">
+        <label><input type="checkbox" name="topic" value="webdev" /> Web Development</label>
+        <label><input type="checkbox" name="topic" value="ml" /> Machine Learning / AI</label>
+        <label><input type="checkbox" name="topic" value="dsa" /> Data Structures & Algorithms</label>
+        <label><input type="checkbox" name="topic" value="cloud" /> Cloud Computing</label>
+        <label><input type="checkbox" name="topic" value="cyber" /> Cybersecurity</label>
+      </div>
+    </div>
+
+    <hr class="divider" />
+
+    <!-- FEEDBACK -->
+    <p class="section-label">Your Feedback</p>
+    <div class="form-group">
+      <label for="comments">Comments / Suggestions</label>
+      <textarea id="comments" name="comments" placeholder="Write your feedback here..."></textarea>
+    </div>
+
+    <!-- SUBMIT -->
+    <button type="submit" class="btn-submit">Submit Feedback</button>
+
+  </form>
+
+</body>
+</html>

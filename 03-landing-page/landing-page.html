@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StudyBuddy - Your Study Companion</title>
+  <style>
+
+    /* reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    /* =====================
+       HEADER
+    ===================== */
+    header {
+      background-color: #1a73e8;
+      color: white;
+      text-align: center;
+      padding: 30px 20px 20px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.88;
+    }
+
+    /* =====================
+       NAVIGATION BAR
+    ===================== */
+    nav {
+      background-color: #1558b0;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 12px 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: bold;
+      padding: 5px 10px;
+      border-radius: 4px;
+      transition: background-color 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #ffffff33;
+    }
+
+    /* =====================
+       HERO SECTION
+    ===================== */
+    .hero {
+      background-color: #e8f0fe;
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      color: #1a73e8;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: #555;
+      max-width: 580px;
+      margin: 0 auto 28px;
+      line-height: 1.7;
+    }
+
+    .hero-btn {
+      display: inline-block;
+      background-color: #1a73e8;
+      color: white;
+      padding: 13px 32px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: bold;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .hero-btn:hover {
+      background-color: #1558b0;
+      transform: scale(1.05);
+    }
+
+    /* =====================
+       FEATURES SECTION
+    ===================== */
+    .features {
+      padding: 60px 20px;
+      text-align: center;
+      background-color: #ffffff;
+    }
+
+    .features h2 {
+      font-size: 1.7rem;
+      color: #1a73e8;
+      margin-bottom: 10px;
+    }
+
+    .features > p {
+      color: #777;
+      font-size: 0.95rem;
+      margin-bottom: 40px;
+    }
+
+    /* cards row using flexbox */
+    .features-grid {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .feature-card {
+      background-color: #f0f4ff;
+      border-radius: 10px;
+      padding: 28px 22px;
+      width: 100%;
+      max-width: 280px;
+      text-align: left;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .feature-icon {
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+
+    .feature-card h3 {
+      font-size: 1.1rem;
+      color: #222;
+      margin-bottom: 8px;
+    }
+
+    .feature-card p {
+      font-size: 0.88rem;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    /* =====================
+       FOOTER
+    ===================== */
+    footer {
+      background-color: #1a73e8;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.88rem;
+    }
+
+    /* =====================
+       RESPONSIVE
+    ===================== */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.6rem;
+      }
+
+      .hero h2 {
+        font-size: 1.5rem;
+      }
+
+      .feature-card {
+        max-width: 100%;
+      }
+
+      nav {
+        gap: 12px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>StudyBuddy 📚</h1>
+    <p>Your smart study companion for students</p>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Features</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h2>Study Smarter, Not Harder</h2>
+    <p>
+      StudyBuddy helps college students organize notes, track deadlines, and
+      collaborate with classmates — all in one place. Built by students, for students.
+    </p>
+    <a href="#" class="hero-btn">Get Started Free</a>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features">
+    <h2>Why Use StudyBuddy?</h2>
+    <p>Everything you need to stay on top of your academics</p>
+
+    <div class="features-grid">
+
+      <div class="feature-card">
+        <div class="feature-icon">🗂️</div>
+        <h3>Smart Notes</h3>
+        <p>
+          Organize your notes subject-wise with tags and search. Never
+          lose an important topic before exams again.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">⏰</div>
+        <h3>Deadline Tracker</h3>
+        <p>
+          Keep track of all your assignment and exam deadlines in one
+          simple dashboard. Get reminders before it's too late.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">👥</div>
+        <h3>Group Study</h3>
+        <p>
+          Create study groups with your classmates, share notes, and
+          solve doubts together from anywhere.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 StudyBuddy. Developed by Ashish Cherian, CSE Final Year Student.</p>
+  </footer>
+
+</body>
+</html>

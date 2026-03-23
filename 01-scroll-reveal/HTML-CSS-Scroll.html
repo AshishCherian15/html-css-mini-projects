@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Scroll Reveal - CSE Student Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      color: #333;
+    }
+
+    /* ---- HEADER ---- */
+    header {
+      background-color: #1a73e8;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto;
+      opacity: 0.9;
+    }
+
+    /* ---- SECTION COMMON ---- */
+    .section {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .section.reverse {
+      flex-direction: row-reverse;
+    }
+
+    .section-text {
+      flex: 1;
+    }
+
+    .section-text h2 {
+      font-size: 1.8rem;
+      color: #1a73e8;
+      margin-bottom: 12px;
+    }
+
+    .section-text p {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: #555;
+    }
+
+    .section-box {
+      flex: 0 0 220px;
+      height: 160px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+    }
+
+    /* ---- BOX COLORS ---- */
+    .box-blue   { background-color: #d0e8ff; }
+    .box-green  { background-color: #d4edda; }
+    .box-yellow { background-color: #fff3cd; }
+    .box-pink   { background-color: #fde2e4; }
+
+    /* ---- DIVIDER ---- */
+    hr {
+      max-width: 900px;
+      margin: 0 auto;
+      border: none;
+      border-top: 1px solid #ccc;
+    }
+
+    /* ---- FOOTER ---- */
+    footer {
+      background-color: #1a73e8;
+      color: white;
+      text-align: center;
+      padding: 24px;
+      margin-top: 60px;
+      font-size: 0.9rem;
+    }
+
+    /* ============================================
+       SCROLL REVEAL ANIMATIONS (CSS ONLY)
+       Using animation-timeline: view() — no JS!
+    ============================================ */
+
+    /* Fade in from bottom */
+    .reveal-up {
+      animation: fadeUp 0.7s ease both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+
+    /* Slide in from left */
+    .reveal-left {
+      animation: slideLeft 0.7s ease both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+
+    /* Slide in from right */
+    .reveal-right {
+      animation: slideRight 0.7s ease both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+
+    /* Fade in */
+    .reveal-fade {
+      animation: fadeIn 0.8s ease both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(50px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideLeft {
+      from { opacity: 0; transform: translateX(-70px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes slideRight {
+      from { opacity: 0; transform: translateX(70px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+
+    /* ---- RESPONSIVE ---- */
+    @media (max-width: 650px) {
+      .section,
+      .section.reverse {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .section-box {
+        width: 100%;
+        flex: none;
+      }
+
+      header h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Computer Science & Engineering</h1>
+    <p>Welcome to my CSE learning page! Here I share topics I study in my B.Tech program — scroll down to explore.</p>
+  </header>
+
+  <!-- SECTION 1 - Data Structures -->
+  <section class="section">
+    <div class="section-text reveal-left">
+      <h2>📚 Data Structures</h2>
+      <p>
+        Data Structures is one of the most important subjects in CSE. We learn about arrays, linked lists, stacks, queues, trees, and graphs. Understanding how to store and manage data efficiently is the foundation of good programming. I personally found binary trees the most interesting to implement!
+      </p>
+    </div>
+    <div class="section-box box-blue reveal-right">💻</div>
+  </section>
+
+  <hr/>
+
+  <!-- SECTION 2 - Operating Systems -->
+  <section class="section reverse">
+    <div class="section-text reveal-right">
+      <h2>⚙️ Operating Systems</h2>
+      <p>
+        OS taught me how computers actually work behind the scenes. Topics like process scheduling, memory management, deadlocks, and file systems were really eye-opening. Writing a simple shell program in C during the lab was honestly one of the coolest things I've done in college so far.
+      </p>
+    </div>
+    <div class="section-box box-green reveal-left">🖥️</div>
+  </section>
+
+  <hr/>
+
+  <!-- SECTION 3 - Computer Networks -->
+  <section class="section">
+    <div class="section-text reveal-left">
+      <h2>🌐 Computer Networks</h2>
+      <p>
+        In Networks, we study how data travels across the internet — from the physical layer all the way to the application layer. Topics like TCP/IP, DNS, HTTP, and routing protocols were very useful. After this subject I finally understood what actually happens when you type a URL in your browser!
+      </p>
+    </div>
+    <div class="section-box box-yellow reveal-right">📡</div>
+  </section>
+
+  <hr/>
+
+  <!-- SECTION 4 - Web Development -->
+  <section class="section reverse">
+    <div class="section-text reveal-up">
+      <h2>🚀 Web Development</h2>
+      <p>
+        Web Dev is something I started learning on my own alongside college. HTML, CSS, and JavaScript are the basics — and now I am exploring React and backend with Node.js. Building projects from scratch and seeing them live on the browser is super satisfying. This page itself is one of my practice assignments!
+      </p>
+    </div>
+    <div class="section-box box-pink reveal-fade">🌍</div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Made by a Ashish Cherian &nbsp;|&nbsp; B.Tech Final Year &nbsp;|&nbsp; HTML & CSS Assignment</p>
+  </footer>
+
+</body>
+</html>
