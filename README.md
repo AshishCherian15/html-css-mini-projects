@@ -173,6 +173,26 @@ Verification: [www.letsupgrade.in/verify](https://www.letsupgrade.in/verify)
 
 ---
 
+## ✅ LetsUpgrade Certificate Verification
+
+**Certificate Holder:** Ashish Cherian  
+**Organizer:** LetsUpgrade EdTech Pvt. Ltd.
+
+### Verified Workshop Completions
+
+| Workshop | Certificate ID | Collaborators | Status |
+|---|---|---|---|
+| Scroll Reveal Animations Essentials Mini Project Workshop | LUESRAFEB12633 | NSDC, ITM Edutech, GDG MAD | ✅ Completed |
+| Product Card Essentials Mini Project Workshop | LUEPCFEB12635 | NSDC, ITM Edutech, GDG MAD | ✅ Completed |
+| HTML & CSS Bootcamp Landing Page Task | LUEHTMLFEB126257 | NSDC, ITM Edutech, GDG MAD | ✅ Completed |
+| Survey Form Essentials Mini Project | LUESFFEB12678 | NSDC, ITM Edutech, GDG MAD | ✅ Completed |
+| Testimonial Block Essentials Mini Project | LUETBFEB12662 | NSDC, ITM Edutech, GDG MAD | ✅ Completed |
+| HTML & CSS Bootcamp Personal Profile Task | LUEHTMLFEB126257 | NSDC, ITM Edutech, GDG MAD | ✅ Completed |
+
+**Verification Link:** [www.letsupgrade.in/verify](https://www.letsupgrade.in/verify)
+
+---
+
 ## 🔗 Quick Links
 
 | Assignment | Live Demo | Source |
